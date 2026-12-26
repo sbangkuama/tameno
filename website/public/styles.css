@@ -1196,6 +1196,54 @@ code {
   font-size: 0.92rem;
 }
 
+/* ---------- Developer ---------- */
+
+.developer-section {
+  padding: 56px 0 64px;
+  background: #fff;
+  border-top: 1px solid var(--line);
+}
+
+.developer-card {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 34px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: linear-gradient(135deg, #f5fbfa, #eef7f4);
+}
+
+.developer-photo {
+  flex: 0 0 104px;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+  border: 3px solid #fff;
+  box-shadow: 0 8px 24px rgba(15, 118, 110, 0.16);
+}
+
+.developer-copy h2 {
+  margin: 12px 0 8px;
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  letter-spacing: -0.03em;
+}
+
+.developer-copy p {
+  margin: 0;
+  color: var(--slate);
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+.developer-copy strong {
+  color: var(--ink);
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {
@@ -1447,6 +1495,13 @@ code {
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .developer-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px;
   }
 
   .footer-bottom {

@@ -13,8 +13,8 @@
 
 window.TAMENO_CONFIG = {
   version: "2.5.0",
-  size: "80.9 MB",
-  released: "December 16, 2026",
+  size: "81.6 MB",
+  released: "December 18, 2026",
 
   // Direct installer asset. GitHub Releases has no bandwidth limit for public repos.
   downloadUrl:
@@ -28,5 +28,5 @@ window.TAMENO_CONFIG = {
   cloudJoinUrl: "https://tameno-relay.sbangkuama.workers.dev/join",
 
   sha256:
-    "7513CC0789F210F1D7DDEF6AF75C16CE3AE188E8CD43CC9848F1F8DDBCC7DA4F",
+    "19EC274172F3CF813EB124BE01C77E282CACC26A7F7BE3389F62BCBC724951F1",
 };
